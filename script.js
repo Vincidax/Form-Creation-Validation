@@ -1,10 +1,10 @@
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', function() {
 
-  // Select the form and feedback div
+  // The form and feedback div
   const form = document.getElementById("registration-form");
   const feedbackDiv = document.getElementById("form-feedback");
 
-  // Listen for form submission
+  // check event for form submission
   form.addEventListener('submit', (event) => {
     event.preventDefault(); // prevent page refresh
 
